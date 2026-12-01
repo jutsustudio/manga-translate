@@ -1,0 +1,19 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # The tests cover config, parsing, typesetting and output. They never
+      # load torch or the models, so CI installs only the light dependencies.
+      - run: pip install pillow numpy opencv-python-headless pyyaml requests python-dotenv pytest
+      - run: pytest -q

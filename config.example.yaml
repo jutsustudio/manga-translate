@@ -1,0 +1,44 @@
+# manga-translate settings. Every value has a built-in default; copy this file,
+# keep the lines you want to change and pass it with --config.
+
+source:
+  lang: ja                # language of the raws: ja (manga) | ko (manhwa)
+                          # picks the OCR engine: manga-ocr (ja) / EasyOCR (ko)
+  webtoon: auto           # sliced webtoons are stitched into one strip so
+                          # bubbles cut across slice borders still translate.
+                          # auto = detect (many same-width slices) | true | false
+
+upscale:
+  enabled: true
+  target_width: 1700      # upscale pages narrower than this (px)
+  tile: 256               # tile size; lower it if you run out of memory
+  model:                  # path to an ESRGAN .pth; empty = Real-ESRGAN x4plus anime
+
+detect:
+  model:                  # Hugging Face repo id or local folder; empty = comic text and bubble detector
+  confidence: 0.40        # detection threshold
+  dedup_overlap: 0.5      # drop a box that is more than this much inside a larger one
+
+translate:
+  api_base:               # empty = $OPENAI_BASE_URL, then https://api.openai.com/v1
+  model:                  # empty = $OPENAI_MODEL; --model overrides both
+  default_lang: English
+  temperature: 0.3
+  max_tokens: 16000       # reasoning models need room for their thinking
+  max_retries: 5
+  glossary:               # same as --glossary
+
+typeset:
+  uppercase: true         # manga lettering convention
+  max_font: 34
+  min_font: 6
+  bubble_fit: 0.80        # text fills this much of the bubble interior
+  free_fit: 0.92          # ... or of a free-text / SFX box
+  fonts:                  # first file that exists wins; bundled fonts are
+    latin:                # found by their fonts/ path
+      - fonts/Bangers-Regular.ttf
+    cyrillic:
+      - fonts/Neucha-Regular.ttf
+
+paths:
+  output: out             # where translated chapters are written

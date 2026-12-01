@@ -1,0 +1,11 @@
+# Glossary: names and terms the model must translate the same way every time.
+# One "source = translation" per line. Text in () is a note for the model,
+# such as gender or speech style. Lines starting with # are ignored.
+#
+# Example for a fictional series, "Neon Koi".
+コイ = Koi (girl, narrator; casual and blunt)
+ハルト = Haruto (boy, Koi's older brother; polite)
+ミナミ先生 = Ms. Minami (woman, homeroom teacher; formal)
+ネオン区 = Neon Ward
+金魚屋 = the Goldfish Shop
+夜市 = night market
