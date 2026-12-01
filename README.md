@@ -9,6 +9,14 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-E0402B" alt="MIT"></a>
 </p>
 
+<p align="center">
+  <a href="https://mangaki.app/manga-translate/">Website</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="https://mangaki.app/">Mangaki app</a>
+</p>
+
 ---
 
 manga-translate is a command-line tool that translates manga and manhwa chapters you
