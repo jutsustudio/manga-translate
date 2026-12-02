@@ -1,4 +1,12 @@
 <p align="center">
+  <a href="https://github.com/jutsustudio/mangaki">Mangaki</a> ·
+  <a href="https://github.com/jutsustudio/tanaki">tanaki</a> ·
+  <b>manga-translate</b> ·
+  <a href="https://github.com/jutsustudio/novel-translate">novel-translate</a> ·
+  <a href="https://mangaki.app/blog/">Blog</a>
+</p>
+
+<p align="center">
   <img src="docs/hero.jpg" alt="manga-translate: translate manga and manhwa pages on your own machine" width="100%">
 </p>
 
@@ -13,8 +21,7 @@
   <a href="https://mangaki.app/manga-translate/">Website</a> ·
   <a href="#install">Install</a> ·
   <a href="#quick-start">Quick start</a> ·
-  <a href="#how-it-works">How it works</a> ·
-  <a href="https://mangaki.app/">Mangaki app</a>
+  <a href="#how-it-works">How it works</a>
 </p>
 
 ---
@@ -269,6 +276,15 @@ GitHub and Hugging Face on first use.
 
 manga-translate is a translation tool. It does not provide, host or download comics;
 you are responsible for the content you translate and for how you share the result.
+
+## Related
+
+- [Mangaki](https://mangaki.app/): an iPhone and iPad reader that opens the CBZ files
+  manga-translate writes ([source](https://github.com/jutsustudio/mangaki)).
+- [tanaki](https://github.com/jutsustudio/tanaki): a tiny Komga-compatible server for a folder
+  of CBZ files, to read translated chapters in Mangaki or any other Komga client.
+- [novel-translate](https://github.com/jutsustudio/novel-translate): the same idea for web
+  novels, chapter by chapter with any OpenAI-compatible chat model.
 
 ## License
 
