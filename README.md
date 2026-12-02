@@ -3,6 +3,7 @@
   <a href="https://github.com/jutsustudio/tanaki">tanaki</a> ·
   <b>manga-translate</b> ·
   <a href="https://github.com/jutsustudio/novel-translate">novel-translate</a> ·
+  <a href="https://github.com/jutsustudio/chapter-tracker">chapter-tracker</a> ·
   <a href="https://mangaki.app/blog/">Blog</a>
 </p>
 
@@ -285,6 +286,8 @@ you are responsible for the content you translate and for how you share the resu
   of CBZ files, to read translated chapters in Mangaki or any other Komga client.
 - [novel-translate](https://github.com/jutsustudio/novel-translate): the same idea for web
   novels, chapter by chapter with any OpenAI-compatible chat model.
+- [chapter-tracker](https://github.com/jutsustudio/chapter-tracker): your own reading list for
+  manga, manhwa, manhua and novels on Cloudflare's free plan.
 
 ## License
 
